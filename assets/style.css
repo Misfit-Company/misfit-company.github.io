@@ -53,3 +53,31 @@
 @media (max-width: 640px) {
   .boss-ability-index ul { grid-template-columns: 1fr; }
 }
+
+
+/* Spell icons sourced from verified WoW Forever spell references */
+.boss-ability-index li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  list-style: none;
+  padding: 3px 0;
+}
+.boss-ability-index ul { padding-left: 0; }
+.spell-icon {
+  display: inline-block;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border: 1px solid #6b5733;
+  border-radius: 4px;
+  vertical-align: middle;
+  image-rendering: auto;
+}
+.ability-row h4 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.ability-row h4 .spell-icon { width: 30px; height: 30px; flex-basis: 30px; }
