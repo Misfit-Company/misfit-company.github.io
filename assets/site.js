@@ -1,0 +1,2 @@
+const menuButton=document.querySelector('.menu');const nav=document.querySelector('.navlinks');if(menuButton&&nav){menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});}
+const current=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('.navlinks a').forEach(a=>{const target=a.getAttribute('href')?.split('/').pop();if(target===current)a.classList.add('active');});
