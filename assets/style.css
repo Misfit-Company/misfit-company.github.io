@@ -53,3 +53,32 @@
 @media (max-width: 640px) {
   .boss-ability-index ul { grid-template-columns: 1fr; }
 }
+
+/* Progression roster composition */
+#structure-governance,#roster-principles{scroll-margin-top:96px}
+.roster-chart{margin:34px 0 46px;--roster-line:rgba(216,180,106,.62)}
+.roster-chart-root{position:relative;text-align:center;padding:22px;background:linear-gradient(145deg,#172536,#101925);border:1px solid #35465c;border-radius:10px}
+.roster-chart-root h2{font:700 clamp(20px,2.4vw,27px)/1.2 Cinzel,serif;color:var(--gold2);letter-spacing:1px;margin:5px 0}
+.roster-chart-root p{margin:0;color:var(--muted);font-size:13px}
+.roster-chart-root:after{content:"";position:absolute;top:100%;left:50%;height:32px;border-left:1px solid var(--roster-line)}
+.roster-branches{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px;padding-top:24px}
+.roster-branches:before{content:"";position:absolute;top:0;left:0;right:0;border-top:1px solid var(--roster-line)}
+.roster-pair{min-width:0;display:flex;flex-direction:column}
+.roster-subteams{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.roster-team{position:relative;min-width:0;text-align:center;padding:18px 12px;background:linear-gradient(145deg,rgba(25,37,53,.98),rgba(14,21,31,.98));border:1px solid #35465c;border-radius:8px}
+.roster-team-10:before{content:"";position:absolute;bottom:100%;left:50%;height:24px;border-left:1px solid var(--roster-line)}
+.roster-size{display:block;color:var(--gold);font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+.roster-team h3{margin:5px 0 0;color:var(--gold2);font:700 17px Cinzel,serif}
+.roster-team-20{margin-top:24px;padding:20px 14px;background:linear-gradient(145deg,#1d2b3d,#111a26);border-color:rgba(216,180,106,.5)}
+.roster-team-20:before{content:"";position:absolute;left:25%;right:25%;top:-13px;border-top:1px solid var(--roster-line)}
+.roster-team-20:after{content:"";position:absolute;left:50%;top:-13px;height:13px;border-left:1px solid var(--roster-line)}
+@media(max-width:640px){
+  .roster-branches{grid-template-columns:1fr;gap:26px;padding:0 0 0 22px}
+  .roster-branches:before{top:0;left:0;right:50%;}
+  .roster-branches:after{content:"";position:absolute;top:0;bottom:0;left:0;border-left:1px solid var(--roster-line)}
+  .roster-pair{position:relative;padding-top:24px}
+  .roster-pair:before{content:"";position:absolute;top:0;left:-22px;right:50%;border-top:1px solid var(--roster-line)}
+  .roster-subteams:before{content:"";position:absolute;top:0;left:25%;right:25%;border-top:1px solid var(--roster-line)}
+  .roster-team-10:before{height:24px}
+  .roster-team-20{width:100%}
+}
